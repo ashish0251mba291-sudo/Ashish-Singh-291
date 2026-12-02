@@ -1,0 +1,6 @@
+{
+  "name": "SAP S/4HANA Logistics & SCM Control Tower",
+  "description": "Simulated SAP S/4HANA Logistics and Supply Chain Management (SCM) ERP workspace with Fiori-inspired launchpad, live T-code command bar, Procure-to-Pay, Inventory & Warehouse Management, Order-to-Cash, Transportation, MRP, Quality Management, and end-to-end VBFA Document Flow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

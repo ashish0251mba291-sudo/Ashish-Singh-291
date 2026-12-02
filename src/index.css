@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --sap-shell-bg: #1d2d3e;
+    --sap-shell-hover: #293e54;
+    --sap-canvas: #f5f6f7;
+    --sap-surface: #ffffff;
+    --sap-surface-subtle: #fafbfc;
+    --sap-border: #d9dfe6;
+    --sap-border-strong: #bcc5cf;
+    --sap-brand: #0070f2;
+    --sap-brand-hover: #0057c2;
+    --sap-brand-soft: #ebf5ff;
+    --sap-text: #1d2d3e;
+    --sap-text-muted: #556b82;
+    --sap-positive: #107e3e;
+    --sap-positive-bg: #f1fdf6;
+    --sap-warning: #c86400;
+    --sap-warning-bg: #fff8ed;
+    --sap-negative: #bb0000;
+    --sap-negative-bg: #fff0f0;
+    --sap-info: #0070f2;
+    --sap-info-bg: #ebf5ff;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--sap-canvas);
+    color: var(--sap-text);
+  }
+
+  .font-mono,
+  .tabular-nums {
+    font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* SAP Fiori slim scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c5ced8;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9aa8b8;
+}
